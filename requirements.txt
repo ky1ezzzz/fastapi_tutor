@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+pydantic>=2.0
+sqlalchemy>=2.0
+bcrypt
+python-jose[cryptography]
+python-multipart
+pytest
+httpx
